@@ -82,7 +82,7 @@ This is the data that I calculated from the `$transaction_total` column:
 
 Also by plotting a quick scatter plot we can get the confirmation that we might have some outliers.
 
-![scatter plot](/assets/image2.png)
+![scatter plot](assets/image2.png)
 
 The average (`$115,608.89`) is significantly higher than the median (`$794.68`), indicating a strongly right-skewed distribution.
 
@@ -135,4 +135,4 @@ And I got only `FALSE` values.
 
 Also looking at the filter for the `datetime` column I got only these values, that looked good:
 
-![datetime column filter](/assets/image.png)
+![datetime column filter](assets/image.png)
