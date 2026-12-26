@@ -1,0 +1,12 @@
+{
+	"cSpell.words": ["winequality"],
+	"sqltools.useNodeRuntime": true,
+	"sqltools.connections": [
+		{
+			"previewLimit": 50,
+			"driver": "SQLite",
+			"name": "Wine DB",
+			"database": "wine_quality.sql"
+		}
+	]
+}
