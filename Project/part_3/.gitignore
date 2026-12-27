@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.ruff_cache/
+.env
+.env.*
+datasets/**
+!datasets/**/
+!datasets/**/.gitkeep
+!datasets/processed/combined_wine_dataset.csv
+outputs/**
+!outputs/**/
+!outputs/**/.gitkeep

@@ -8,5 +8,6 @@
 			"name": "Wine DB",
 			"database": "wine_quality.sql"
 		}
-	]
+	],
+	"python-envs.defaultEnvManager": "ms-python.python:system"
 }
