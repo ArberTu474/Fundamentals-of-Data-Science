@@ -82,7 +82,7 @@ After completing the data quality assessment, I summarized the cleaning decision
 
 No missing values, incorrect data types or invalid values were identified. Potential outliers were retained because they may represent valid chemical measurements.
 
-The prepared dataset was exported as `winequality_cleaned.csv` and will be used by all team members for further data analysis, statistical testing and machine learning. The original dataset was preserved in the `raw_data` worksheet.
+Removing 1177 exact duplicate copies reduced the dataset from 6497 to 5320 records, comprising 1359 red wines and 3961 white wines. The integrated dataset contained 13 columns. Adding the derived quality_band column increased the final exported dataset to 14 columns.
 
 ---
 
